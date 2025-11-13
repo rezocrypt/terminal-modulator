@@ -2,6 +2,8 @@
 
 This is a program for converting text to sinusoid and printing it in terminal (or saveing in txt file).
 
+<img width="1903" height="928" alt="image" src="https://github.com/user-attachments/assets/be3522e5-75d5-4a9b-beac-11d14e399b28" />
+
 
 **Created:** 2023
 
